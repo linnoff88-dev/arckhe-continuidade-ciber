@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Protección: checklist de 4 frentes | Kit de Continuidad</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+ :root{color-scheme:light}
+ *{box-sizing:border-box}
+ body{margin:0;background:#f4f4f1;color:#16161a;font:16px/1.55 Inter,system-ui,sans-serif}
+ .sheet{max-width:820px;margin:24px auto;background:#fff;padding:36px 44px;border:1px solid #ddd}
+ h1{font-family:Sora,sans-serif;font-size:1.9rem;margin:.2em 0 .5em;letter-spacing:-.02em}
+ h2{font-family:Sora,sans-serif;font-size:1.2rem;margin:1.5em 0 .5em;padding-bottom:.2em;border-bottom:2px solid #FACC15}
+ p{margin:.6em 0} code{font-family:"JetBrains Mono",monospace;background:#f1f1ee;padding:0 .25em;border-radius:4px}
+ table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.92rem}
+ th,td{border:1px solid #888;padding:7px 8px;text-align:left;vertical-align:top;min-height:2.2em}
+ th{background:#f6e9a5;font-family:Sora,sans-serif;font-size:.85rem}
+ td{height:2.4em}
+ blockquote{margin:1em 0;padding:.4em 1.1em;border-left:4px solid #FACC15;background:#faf7e6}
+ ul,ol{padding-left:1.3em} li{margin:.3em 0}
+ ul.chk{list-style:none;padding-left:0} ul.chk li{display:flex;gap:10px;align-items:flex-start}
+ .box{flex:0 0 16px;width:16px;height:16px;border:2px solid #16161a;border-radius:3px;margin-top:.28em}
+ .bar{max-width:820px;margin:16px auto 0;display:flex;gap:12px;justify-content:space-between;font-size:.9rem;padding:0 4px}
+ .bar a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+ .bar button{background:#FACC15;border:0;border-radius:10px;padding:.5em 1em;font-weight:600;cursor:pointer;font-family:Sora,sans-serif;color:#1a1206}
+ .foot{max-width:820px;margin:0 auto 30px;font-size:.8rem;color:#555;padding:0 4px}
+ @media print{body{background:#fff} .sheet{margin:0;border:0;padding:0;max-width:none} .bar,.foot{display:none} h1,h2,table,blockquote{break-inside:avoid} body{font-size:12pt}}
+ @media(max-width:600px){.sheet{padding:22px 18px;margin:12px 6px}}
+</style></head><body>
+<div class="bar"><a href="../../guia/es/">Volver a la guia</a><button onclick="window.print()">Imprimir esta ficha</button></div>
+<main class="sheet">
+<h1>5. Protección: checklist de 4 frentes</h1>
+<p>Trabaje en un frente por semana. Marque solo lo que <strong>está realmente hecho</strong>.</p>
+<p>Organización: ______________________________  Fecha: ____/____/______</p>
+<h2>A. Copias de seguridad 3-2-1 (con prueba de restauración)</h2>
+<p>Regla 3-2-1: <strong>3 copias</strong> de los datos importantes, en <strong>2 tipos de medios</strong> diferentes, con <strong>1 copia fuera del lugar</strong> (y, de preferencia, desconectada de la red o inmutable, para que un ataque tampoco pueda borrar la copia de seguridad).</p>
+<ul class="chk"><li><span class="box"></span><span>Sé cuáles son los datos importantes (la lista del kit 1 lo indica).</span></li><li><span class="box"></span><span>Hay 3 copias: la original y dos más.</span></li><li><span class="box"></span><span>Están en 2 tipos de medios diferentes (por ejemplo, disco externo y nube).</span></li><li><span class="box"></span><span>Hay 1 copia en otro lugar (otra habitación, otra casa o la nube).</span></li><li><span class="box"></span><span>Al menos 1 copia está desconectada de la red o es inmutable.</span></li><li><span class="box"></span><span><strong>Ya restauré un archivo real a partir de la copia de seguridad.</strong> Fecha de la última prueba: ____/____/______</span></li><li><span class="box"></span><span>Sé cuánto tiempo lleva restaurarlo todo: ______ horas.</span></li></ul>
+<p>Una copia de seguridad que nunca se ha restaurado es una esperanza, no una copia de seguridad.</p>
+<h2>B. Contraseña segura y segundo factor</h2>
+<ul class="chk"><li><span class="box"></span><span>Uso un administrador de contraseñas; cada servicio tiene su propia contraseña larga (una frase de 4 o más palabras sirve).</span></li><li><span class="box"></span><span>Segundo factor (aplicación de autenticación o llave física) activado en: correo electrónico principal, administración del sistema, banco y nube.</span></li><li><span class="box"></span><span>Nadie comparte contraseñas por mensaje ni usa la misma «contraseña de la empresa» para todos.</span></li><li><span class="box"></span><span>Los códigos de recuperación están impresos y guardados en un lugar seguro.</span></li></ul>
+<h2>C. Actualizaciones</h2>
+<ul class="chk"><li><span class="box"></span><span>Actualizaciones automáticas activadas en sistemas, navegadores y antivirus.</span></li><li><span class="box"></span><span>Los routers, las cámaras y los equipos olvidados también están actualizados.</span></li><li><span class="box"></span><span>Hay una persona responsable de revisar esto 1 vez al mes: ______________________</span></li><li><span class="box"></span><span>Se eliminaron los programas que ya nadie usa.</span></li></ul>
+<h2>D. Acceso mínimo: quién entra a dónde</h2>
+<p>Cada persona accede <strong>solo a lo que necesita para su trabajo</strong>. Una cuenta de administrador no sirve para leer el correo electrónico.</p>
+<table><thead><tr><th>Persona</th><th>Sistemas que usa</th><th>Nivel (lectura, edición, administrador)</th><th>Revisado el</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+<ul class="chk"><li><span class="box"></span><span>A quienes dejaron la organización se les eliminaron todas las cuentas el mismo día.</span></li><li><span class="box"></span><span>La cuenta de administrador está separada de la cuenta de uso diario.</span></li><li><span class="box"></span><span>Revisión de esta tabla cada 3 meses. Última: ____/____/______</span></li></ul>
+</main>
+<div class="foot">Kit de Continuidad, INEMA.CLUB. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.</div>
+</body></html>

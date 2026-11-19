@@ -1,0 +1,153 @@
+{
+  "organizacao": "<nome da sua organizacao>",
+  "servicos_criticos": [
+    {
+      "nome": "<servico 1>",
+      "responsavel": "<quem>",
+      "se_cair_fazemos": "<o que fazer no papel>",
+      "tolerancia_horas": 0
+    },
+    {
+      "nome": "<servico 2>",
+      "responsavel": "<quem>",
+      "se_cair_fazemos": "<o que fazer no papel>",
+      "tolerancia_horas": 0
+    },
+    {
+      "nome": "<servico 3>",
+      "responsavel": "<quem>",
+      "se_cair_fazemos": "<o que fazer no papel>",
+      "tolerancia_horas": 0
+    },
+    {
+      "nome": "<servico 4>",
+      "responsavel": "<quem>",
+      "se_cair_fazemos": "<o que fazer no papel>",
+      "tolerancia_horas": 0
+    },
+    {
+      "nome": "<servico 5>",
+      "responsavel": "<quem>",
+      "se_cair_fazemos": "<o que fazer no papel>",
+      "tolerancia_horas": 0
+    }
+  ],
+  "papeis": {
+    "decisor_incidente": "<preencha>",
+    "substituto": "<preencha>",
+    "comunicacao": "<preencha>",
+    "tecnico": "<preencha>",
+    "juridico_ou_dpo": "<preencha>"
+  },
+  "contatos_fora_do_sistema": {
+    "copia_impressa": false,
+    "local_copia": "<onde fica a copia impressa>",
+    "contatos": [
+      {
+        "nome": "<nome>",
+        "funcao": "<funcao>",
+        "telefone": "<telefone>"
+      },
+      {
+        "nome": "<nome>",
+        "funcao": "<funcao>",
+        "telefone": "<telefone>"
+      },
+      {
+        "nome": "<nome>",
+        "funcao": "<funcao>",
+        "telefone": "<telefone>"
+      },
+      {
+        "nome": "<nome>",
+        "funcao": "<funcao>",
+        "telefone": "<telefone>"
+      },
+      {
+        "nome": "<nome>",
+        "funcao": "<funcao>",
+        "telefone": "<telefone>"
+      }
+    ]
+  },
+  "plano_24h": {
+    "hora_0_a_1": [
+      "<preencha>",
+      "<preencha>",
+      "<preencha>"
+    ],
+    "hora_1_a_4": [
+      "<preencha>",
+      "<preencha>",
+      "<preencha>"
+    ],
+    "hora_4_a_24": [
+      "<preencha>",
+      "<preencha>",
+      "<preencha>"
+    ]
+  },
+  "backup": {
+    "copias": 0,
+    "midias_diferentes": 0,
+    "copia_fora_do_local": false,
+    "backup_offline_ou_imutavel": false,
+    "ultimo_teste_restauracao": "<AAAA-MM-DD>"
+  },
+  "senhas": {
+    "gerenciador": false,
+    "segundo_fator_email_e_admin": false,
+    "senhas_compartilhadas_eliminadas": false
+  },
+  "atualizacoes": {
+    "automaticas": false,
+    "responsavel": "<preencha>",
+    "ultima_revisao": "<AAAA-MM-DD>"
+  },
+  "acessos": {
+    "ultima_revisao": "<AAAA-MM-DD>",
+    "ex_funcionarios_removidos": false,
+    "admin_separado": false
+  },
+  "fornecedores_criticos": [
+    {
+      "nome": "<nome>",
+      "servico": "<servico>",
+      "contato": "<contato>",
+      "contrato_ou_sla": "<contrato>"
+    },
+    {
+      "nome": "<nome>",
+      "servico": "<servico>",
+      "contato": "<contato>",
+      "contrato_ou_sla": "<contrato>"
+    },
+    {
+      "nome": "<nome>",
+      "servico": "<servico>",
+      "contato": "<contato>",
+      "contrato_ou_sla": "<contrato>"
+    }
+  ],
+  "modo_manual": {
+    "fichas_impressas": false,
+    "local_fichas": "<preencha>",
+    "pessoa_treinada": "<preencha>"
+  },
+  "aviso": {
+    "modelo_mensagem_pronto": false,
+    "canal_alternativo": "<preencha>"
+  },
+  "registro_incidente": {
+    "modelo_pronto": false
+  },
+  "simulado": {
+    "ultimo": "<AAAA-MM-DD>",
+    "frequencia_dias": 90
+  },
+  "lgpd": {
+    "tem_dados_pessoais": true,
+    "encarregado_definido": false,
+    "sabe_comunicar_anpd": false
+  }
+}

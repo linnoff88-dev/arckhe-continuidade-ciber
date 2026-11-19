@@ -1,0 +1,53 @@
+{
+  "organizacao": "Clinica Exemplo (dados ficticios)",
+  "servicos_criticos": [
+    {"nome": "Agenda de consultas", "responsavel": "Marta (recepcao)", "se_cair_fazemos": "Agenda de papel do dia, impressa as 7h", "tolerancia_horas": 4},
+    {"nome": "Prontuarios", "responsavel": "Dr. Paulo", "se_cair_fazemos": "Ficha de papel e digitar depois", "tolerancia_horas": 2},
+    {"nome": "Faturamento", "responsavel": "Rita (financeiro)", "se_cair_fazemos": "Recibo manual numerado", "tolerancia_horas": 48},
+    {"nome": "E-mail e telefone", "responsavel": "Joao (TI terceirizado)", "se_cair_fazemos": "Celular da clinica e WhatsApp do balcao", "tolerancia_horas": 4},
+    {"nome": "Exames (laboratorio parceiro)", "responsavel": "Dr. Paulo", "se_cair_fazemos": "Pedido por telefone e resultado por fax ou retirada", "tolerancia_horas": 24}
+  ],
+  "papeis": {
+    "decisor_incidente": "Dr. Paulo",
+    "substituto": "Marta",
+    "comunicacao": "Rita",
+    "tecnico": "Joao (TI terceirizado)",
+    "juridico_ou_dpo": "Escritorio Silva (a contratar)"
+  },
+  "contatos_fora_do_sistema": {
+    "copia_impressa": true,
+    "local_copia": "Gaveta da recepcao e pasta na casa do Dr. Paulo",
+    "contatos": [
+      {"nome": "Dr. Paulo", "funcao": "Decisor", "telefone": "(00) 90000-0001"},
+      {"nome": "Marta", "funcao": "Substituta", "telefone": "(00) 90000-0002"},
+      {"nome": "Joao", "funcao": "TI", "telefone": "(00) 90000-0003"},
+      {"nome": "Provedor de internet", "funcao": "Suporte", "telefone": "(00) 3000-0004"},
+      {"nome": "Seguradora", "funcao": "Apolice", "telefone": "(00) 4000-0005"}
+    ]
+  },
+  "plano_24h": {
+    "hora_0_a_1": ["Desligar a maquina afetada da rede (cabo ou Wi-Fi)", "Ligar para o decisor e para o TI pelo telefone", "Abrir o registro do incidente em papel"],
+    "hora_1_a_4": ["Ativar as fichas de papel", "Avisar clientes pelo canal alternativo", "TI confirma o que foi afetado e o que o backup cobre"],
+    "hora_4_a_24": ["Decidir o que restaurar primeiro", "Avaliar se ha dado pessoal envolvido", "Reunir a equipe e atualizar o registro"]
+  },
+  "backup": {
+    "copias": 3,
+    "midias_diferentes": 2,
+    "copia_fora_do_local": true,
+    "backup_offline_ou_imutavel": false,
+    "ultimo_teste_restauracao": "2026-09-02"
+  },
+  "senhas": {"gerenciador": true, "segundo_fator_email_e_admin": true, "senhas_compartilhadas_eliminadas": false},
+  "atualizacoes": {"automaticas": true, "responsavel": "Joao", "ultima_revisao": "2026-10-20"},
+  "acessos": {"ultima_revisao": "2026-08-01", "ex_funcionarios_removidos": true, "admin_separado": false},
+  "fornecedores_criticos": [
+    {"nome": "Provedor de internet", "servico": "Link principal", "contato": "(00) 3000-0004", "contrato_ou_sla": "Contrato 12 meses"},
+    {"nome": "Software de prontuario", "servico": "Sistema na nuvem", "contato": "suporte@exemplo.invalid", "contrato_ou_sla": "SLA 99%"},
+    {"nome": "Joao TI", "servico": "Suporte tecnico", "contato": "(00) 90000-0003", "contrato_ou_sla": "Hora avulsa"}
+  ],
+  "modo_manual": {"fichas_impressas": true, "local_fichas": "Segunda gaveta da recepcao", "pessoa_treinada": "Marta e Rita"},
+  "aviso": {"modelo_mensagem_pronto": true, "canal_alternativo": "WhatsApp do balcao e cartaz na porta"},
+  "registro_incidente": {"modelo_pronto": true},
+  "simulado": {"ultimo": "2026-04-10", "frequencia_dias": 90},
+  "lgpd": {"tem_dados_pessoais": true, "encarregado_definido": false, "sabe_comunicar_anpd": false}
+}

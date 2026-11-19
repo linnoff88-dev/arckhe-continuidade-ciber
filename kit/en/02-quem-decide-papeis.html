@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Who decides: roles page | Continuity Kit</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+ :root{color-scheme:light}
+ *{box-sizing:border-box}
+ body{margin:0;background:#f4f4f1;color:#16161a;font:16px/1.55 Inter,system-ui,sans-serif}
+ .sheet{max-width:820px;margin:24px auto;background:#fff;padding:36px 44px;border:1px solid #ddd}
+ h1{font-family:Sora,sans-serif;font-size:1.9rem;margin:.2em 0 .5em;letter-spacing:-.02em}
+ h2{font-family:Sora,sans-serif;font-size:1.2rem;margin:1.5em 0 .5em;padding-bottom:.2em;border-bottom:2px solid #FACC15}
+ p{margin:.6em 0} code{font-family:"JetBrains Mono",monospace;background:#f1f1ee;padding:0 .25em;border-radius:4px}
+ table{border-collapse:collapse;width:100%;margin:.8em 0;font-size:.92rem}
+ th,td{border:1px solid #888;padding:7px 8px;text-align:left;vertical-align:top;min-height:2.2em}
+ th{background:#f6e9a5;font-family:Sora,sans-serif;font-size:.85rem}
+ td{height:2.4em}
+ blockquote{margin:1em 0;padding:.4em 1.1em;border-left:4px solid #FACC15;background:#faf7e6}
+ ul,ol{padding-left:1.3em} li{margin:.3em 0}
+ ul.chk{list-style:none;padding-left:0} ul.chk li{display:flex;gap:10px;align-items:flex-start}
+ .box{flex:0 0 16px;width:16px;height:16px;border:2px solid #16161a;border-radius:3px;margin-top:.28em}
+ .bar{max-width:820px;margin:16px auto 0;display:flex;gap:12px;justify-content:space-between;font-size:.9rem;padding:0 4px}
+ .bar a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+ .bar button{background:#FACC15;border:0;border-radius:10px;padding:.5em 1em;font-weight:600;cursor:pointer;font-family:Sora,sans-serif;color:#1a1206}
+ .foot{max-width:820px;margin:0 auto 30px;font-size:.8rem;color:#555;padding:0 4px}
+ @media print{body{background:#fff} .sheet{margin:0;border:0;padding:0;max-width:none} .bar,.foot{display:none} h1,h2,table,blockquote{break-inside:avoid} body{font-size:12pt}}
+ @media(max-width:600px){.sheet{padding:22px 18px;margin:12px 6px}}
+</style></head><body>
+<div class="bar"><a href="../../guia/en/">Back to the guide</a><button onclick="window.print()">Print this sheet</button></div>
+<main class="sheet">
+<h1>2. Who decides: roles page</h1>
+<p>One page only. During a crisis, no one wants to debate who is in charge. Write it down beforehand.</p>
+<p>Organization: ______________________________  Date: ____/____/______</p>
+<h2>Roles</h2>
+<table><thead><tr><th>Role</th><th>What they do</th><th>Name</th><th>Backup</th><th>Phone (outside the system)</th></tr></thead><tbody><tr><td><strong>Incident decision-maker</strong></td><td>Decides what to shut down, what to bring back online, and when to notify people. Only this person can authorize payment, contact with the press, and engaging legal counsel.</td><td></td><td></td><td></td></tr><tr><td><strong>Communications</strong></td><td>Speaks with customers, citizens, the team, and the press. Uses the notification template. No one else speaks on behalf of the organization.</td><td></td><td></td><td></td></tr><tr><td><strong>Technical</strong></td><td>Isolates machines, checks the backup, and restores systems. May be an internal staff member or a vendor.</td><td></td><td></td><td></td></tr><tr><td><strong>Record-keeper</strong></td><td>Writes down the time, the decision, and who made it, on paper.</td><td></td><td></td><td></td></tr><tr><td><strong>Legal / data protection officer</strong></td><td>Assesses whether personal data is involved and whether notification is required.</td><td></td><td></td><td></td></tr></tbody></table>
+<h2>Golden rules</h2>
+<ol><li>The decision-maker and the backup <strong>cannot</strong> be the same person.</li><li>If the decision-maker does not respond within 15 minutes, the backup takes over. No permission needed.</li><li>Whoever finds the problem tells the decision-maker first and <strong>does not try to fix it alone</strong> (they could erase traces and make things worse).</li><li>Important decisions go on paper: time, what was decided, who decided.</li><li>Only the person in the "Communications" role speaks externally.</li></ol>
+<h2>Wrap-up</h2>
+<ul class="chk"><li><span class="box"></span><span>Each role has a name and a backup.</span></li><li><span class="box"></span><span>Everyone named knows they are listed on this page and has read it.</span></li><li><span class="box"></span><span>The page is printed and stored away from the computer.</span></li></ul>
+</main>
+<div class="foot">Continuity Kit, INEMA.CLUB. Educational material: it does not guarantee security or replace technical or legal advice.</div>
+</body></html>
