@@ -1,19 +1,19 @@
-# Kit de Continuidad (INEMA)
+# Kit de Continuidad (ARCKHÉ)
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-## Qué es
+## QuÃ© es
 
-Cuando un sistema cae o llega un ataque, el daño depende de lo que estaba listo antes. El Kit de Continuidad es un conjunto gratuito de fichas para imprimir y un verificador simple, hecho para pequeñas empresas, municipios y profesionales independientes. Ayuda a definir qué no puede parar, quién decide, cómo proteger los datos y qué hacer en las primeras 24 horas. Para empezar bastan papel, lápiz y media hora con el equipo. Es material educativo y no reemplaza la asesoría técnica ni jurídica.
+Cuando un sistema cae o llega un ataque, el daÃ±o depende de lo que estaba listo antes. El Kit de Continuidad es un conjunto gratuito de fichas para imprimir y un verificador simple, hecho para pequeÃ±as empresas, municipios y profesionales independientes. Ayuda a definir quÃ© no puede parar, quiÃ©n decide, cÃ³mo proteger los datos y quÃ© hacer en las primeras 24 horas. Para empezar bastan papel, lÃ¡piz y media hora con el equipo. Es material educativo y no reemplaza la asesorÃ­a tÃ©cnica ni jurÃ­dica.
 
-## Guía de uso
+## GuÃ­a de uso
 
-Guía completa: **https://inematds.github.io/continuidade-ciber/guia/es/**
+GuÃ­a completa: **https://linnoff88-dev.github.io/
 
-## Uso rápido
+## Uso rÃ¡pido
 
 ```bash
-git clone https://github.com/inematds/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # complete con los datos de su plan
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # vea la nota y lo que falta (ejemplo ficticio)
@@ -21,11 +21,11 @@ python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13
 
 ## Contenido
 
-- `guia/`: la página de la guía en PT, EN y ES.
-- `kit/`: 10 fichas para imprimir (HTML y Markdown); los otros idiomas están en `kit/en/` y `kit/es/`.
-- `verificador/`: `verifica.py` (Python 3, solo lectura, sin red), `plano-modelo.json` y `plano-exemplo.json`. Use `--idioma es` para mensajes en español.
-- `tools/`: generador de las páginas.
+- `guia/`: la pÃ¡gina de la guÃ­a en PT, EN y ES.
+- `kit/`: 10 fichas para imprimir (HTML y Markdown); los otros idiomas estÃ¡n en `kit/en/` y `kit/es/`.
+- `verificador/`: `verifica.py` (Python 3, solo lectura, sin red), `plano-modelo.json` y `plano-exemplo.json`. Use `--idioma es` para mensajes en espaÃ±ol.
+- `tools/`: generador de las pÃ¡ginas.
 
 ## Aviso
 
-Material educativo, gratuito y abierto (INEMA.CLUB). No garantiza seguridad ni reemplaza la asesoría técnica o jurídica. Los incidentes con datos personales se rigen por la LGPD brasileña y la ANPD: confirme plazos y reglas vigentes en el sitio de la ANPD o con un profesional.
+Material educativo, gratuito y abierto (ARCKHÉ AI). No garantiza seguridad ni reemplaza la asesorÃ­a tÃ©cnica o jurÃ­dica. Los incidentes con datos personales se rigen por la LGPD brasileÃ±a y la ANPD: confirme plazos y reglas vigentes en el sitio de la ANPD o con un profesional.

@@ -7,7 +7,7 @@
  "nav_lgpd": "LGPD",
  "nav_tec": "Kit (technical)",
  "toggle": "Switch theme",
- "chip": "Free kit · Planning, protection, and continuity",
+ "chip": "Free kit Â· Planning, protection, and continuity",
  "h1": "If the system goes down, will your team know what to do in the first hour? The <span class=\"amb\">Continuity Kit</span> gets you ready, for free.",
  "lead": "Attacks and system outages come without warning. The impact depends on what was agreed in advance: who makes decisions, where the backup is, and how to serve people on paper.",
  "cta1": "Understand the case",
@@ -87,12 +87,12 @@
  "pre2_p": "Python 3 (any recent version). Standard library only. The program reads the file, writes nothing, and does not use the internet.",
  "pre3_t": "To download the kit",
  "pre3_p": "A browser (ZIP button) or Git.",
- "guia_chip": "User guide · step by step",
+ "guia_chip": "User guide Â· step by step",
  "guia_h2": "From the first sheet to the plan score",
  "guia_sub": "Five steps. The first three are paper-based; use the checker afterward.",
  "s1_t": "Download the kit",
  "s1_p": "Use the ZIP button above or Git.",
- "s1_c": "git clone https://github.com/inematds/continuidade-ciber.git\ncd continuidade-ciber",
+ "s1_c": "git clone https://github.com/linnoff88-dev/continuidade-ciber.git\ncd continuidade-ciber",
  "s2_t": "Fill out sheets 1 to 4 with your team",
  "s2_p": "Set aside 30 minutes. Start with sheet 1 (what must keep running) and finish with sheet 4 (the 24-hour plan). Then complete sheets 5 to 10 in whatever order makes sense, one per week.",
  "s2_c": "# the sheets are in kit/ (print the .html files)\nkit/01-o-que-nao-pode-parar.html",
@@ -113,7 +113,7 @@
  "lim2_t": "It does not replace professional advice",
  "lim2_p": "This is educational material. For complex systems, contracts, and legal questions, consult a security professional and a lawyer.",
  "lim3_t": "It is not a product",
- "lim3_p": "Free and open, like all INEMA.CLUB content. Copy, adapt, and share it.",
+ "lim3_p": "Free and open, like all ARCKHÉ AI content. Copy, adapt, and share it.",
  "foot_nota": "Educational kit, no security guarantee",
- "foot_repo": "inematds/continuidade-ciber"
+ "foot_repo": "linnoff88-dev/continuidade-ciber"
 }

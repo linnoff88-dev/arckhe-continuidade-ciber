@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verificador do Kit Continuidade (INEMA).
+"""Verificador do Kit Continuidade (ARCKHÉ).
 
 Le um plano.json preenchido e da uma nota de 0 a 10, dizendo o que falta.
 So leitura: nao grava nada, nao usa rede, so a biblioteca padrao do Python 3.

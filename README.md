@@ -1,4 +1,4 @@
-﻿# Kit Continuidade (INEMA)
+# Kit Continuidade (ARCKHÉ)
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -14,12 +14,12 @@ Quando o sistema cai ou um ataque chega, o estrago depende do que estava pronto 
 
 ## Guia de uso
 
-Guia completo: **https://inematds.github.io/continuidade-ciber/guia/**
+Guia completo: **https://linnoff88-dev.github.io/
 
 ## Uso rÃ¡pido
 
 ```bash
-git clone https://github.com/inematds/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # preencha com os dados do seu plano
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # veja a nota e o que falta (exemplo fictÃ­cio)
@@ -34,7 +34,7 @@ python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13
 
 ## Aviso
 
-Material educativo, gratuito e aberto (INEMA.CLUB). NÃ£o garante seguranÃ§a nem substitui consultoria tÃ©cnica ou jurÃ­dica. Incidente com dado pessoal tem regras da LGPD e da ANPD: confirme prazos e regras atuais no site da ANPD ou com um profissional.
+Material educativo, gratuito e aberto (ARCKHÉ AI). NÃ£o garante seguranÃ§a nem substitui consultoria tÃ©cnica ou jurÃ­dica. Incidente com dado pessoal tem regras da LGPD e da ANPD: confirme prazos e regras atuais no site da ANPD ou com um profissional.
 
 ---
 

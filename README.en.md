@@ -1,6 +1,6 @@
-# Continuity Kit (INEMA)
+# Continuity Kit (ARCKHÉ)
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
 ## What it is
 
@@ -8,12 +8,12 @@ When a system goes down or an attack hits, the damage depends on what was ready 
 
 ## User guide
 
-Full guide: **https://inematds.github.io/continuidade-ciber/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/
 
 ## Quick start
 
 ```bash
-git clone https://github.com/inematds/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # fill in with your plan data
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # see the score and what is missing (fictional example)
@@ -28,4 +28,4 @@ python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13
 
 ## Notice
 
-Free, open educational material (INEMA.CLUB). It does not guarantee security or replace technical or legal advice. Incidents involving personal data fall under Brazilian LGPD and ANPD rules: check current deadlines and rules on the ANPD website or with a professional.
+Free, open educational material (ARCKHÉ AI). It does not guarantee security or replace technical or legal advice. Incidents involving personal data fall under Brazilian LGPD and ANPD rules: check current deadlines and rules on the ANPD website or with a professional.
