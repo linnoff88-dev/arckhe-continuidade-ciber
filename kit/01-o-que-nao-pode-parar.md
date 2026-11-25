@@ -1,14 +1,14 @@
-# 1. O que não pode parar
+# 1. O que nêo pode parar
 
 Modelo para imprimir. Preencha com a sua equipe em 30 minutos. Guarde uma cópia em papel.
 
-Organização: ______________________________  Data: ____/____/______
+Organizaçêo: ______________________________  Data: ____/____/______
 
 ## Como preencher
 
 Pergunta-guia: **se isto parar agora, em quantas horas alguém é prejudicado de verdade?** Escolha no máximo 5 serviços. Se tudo é crítico, nada é.
 
-| # | Serviço que não pode parar | Quem responde por ele | Aguenta parado por quantas horas | Se cair, fazemos assim (no papel) |
+| # | Serviço que nêo pode parar | Quem responde por ele | Aguenta parado por quantas horas | Se cair, fazemos assim (no papel) |
 |---|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
@@ -25,6 +25,6 @@ Pergunta-guia: **se isto parar agora, em quantas horas alguém é prejudicado de
 
 ## Fecho
 
-- [ ] Os 5 serviços estão escritos e cada um tem um responsável com nome.
+- [ ] Os 5 serviços estêo escritos e cada um tem um responsável com nome.
 - [ ] Cada serviço tem um "se cair, fazemos assim" que cabe numa linha.
-- [ ] Esta folha está impressa e guardada em lugar que não depende do computador.
+- [ ] Esta folha está impressa e guardada em lugar que nêo depende do computador.

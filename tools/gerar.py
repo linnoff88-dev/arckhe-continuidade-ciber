@@ -25,9 +25,9 @@ LANGS = {
 }
 BRAND = {"pt": "Kit Continuidade", "en": "Continuity Kit", "es": "Kit de Continuidad"}
 LABELS = {
-    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHÉ AI. Material educativo: nÃ£o garante seguranÃ§a nem substitui consultoria tÃ©cnica ou jurÃ­dica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
-    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHÉ AI. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
-    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHÉ AI. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
+    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHê AI. Material educativo: nêÂ£o garante seguranêÂ§a nem substitui consultoria têÂ©cnica ou jurêÂ­dica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
+    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHê AI. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
+    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHê AI. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
 }
 
 CSS = r"""
@@ -50,7 +50,7 @@ CSS = r"""
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
@@ -134,7 +134,7 @@ def page(lang, T):
     for i, (f, t) in enumerate(zip(files, T["kit_items"]), 1):
         items += '<li><span class="n">%02d</span><span class="l"><a href="%s%s.html">%s</a></span><a class="md" href="%s%s.md">%s</a></li>\n' % (
             i, L["kit"], f, html.escape(t), L["mdkit"], f, T["kit_md"])
-    flow = '<span class="arr">â†’</span>'.join("<span>%s</span>" % html.escape(x) for x in T["fluxo"])
+    flow = '<span class="arr">ê¢â â</span>'.join("<span>%s</span>" % html.escape(x) for x in T["fluxo"])
     # saida real do verificador no idioma
     cmd = "python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13" + ("" if lang == "pt" else " --idioma " + lang)
     out = subprocess.run([sys.executable, str(ROOT / "verificador/verifica.py"), str(ROOT / "verificador/plano-exemplo.json"), "--hoje", "2026-11-13", "--idioma", lang],
@@ -161,12 +161,12 @@ def page(lang, T):
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ðŸ›¡ï¸</span> {BRAND[lang]}</a>
+  <a class="brand" href="#top"><span class="emoji">ê°Å¸âºÂ¡ê¯Â¸Â</span> {BRAND[lang]}</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="ARCKHê" href="https://ARCKHê AI" target="_blank" rel="noopener">ARCKHê AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHê.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#caso">{T['nav_caso']}</a>
@@ -175,7 +175,7 @@ def page(lang, T):
     <a class="sec" href="#lgpd">{T['nav_lgpd']}</a>
     <a class="sec" href="#tecnico">{T['nav_tec']}</a>
     <span class="lang">{selector}</span>
-    <button class="tgl" id="themeToggle" aria-label="{L['tgl']}" title="{L['tgl']}">ðŸŒ™</button>
+    <button class="tgl" id="themeToggle" aria-label="{L['tgl']}" title="{L['tgl']}">ê°Å¸Åâ¢</button>
     <a class="btn" href="{REPO}" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
@@ -309,9 +309,9 @@ def page(lang, T):
 <footer>
   <div class="wrap">
     <div class="pill">HTML</div><div class="pill">Markdown</div><div class="pill">Python 3</div>
-    <p style="margin-top:18px">{BRAND[lang]} Â· {T['foot_nota']} Â·
-      <a href="{REPO}">{T['foot_repo']}</a> Â·
-      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+    <p style="margin-top:18px">{BRAND[lang]} êÂ· {T['foot_nota']} êÂ·
+      <a href="{REPO}">{T['foot_repo']}</a> êÂ·
+      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>
 
@@ -319,10 +319,10 @@ def page(lang, T):
   (function(){{
     var KEY='{SLUG}-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){{ b.classList.add('light'); t.textContent='â˜€ï¸'; }}
+    if(localStorage.getItem(KEY)==='light'){{ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }}
     t.addEventListener('click',function(){{
       var light=b.classList.toggle('light');
-      t.textContent=light?'â˜€ï¸':'ðŸŒ™';
+      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
       localStorage.setItem(KEY, light?'light':'dark');
     }});
   }})();

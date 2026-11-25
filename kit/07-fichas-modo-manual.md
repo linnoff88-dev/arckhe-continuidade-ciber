@@ -1,10 +1,10 @@
 # 7. Modo manual: fichas em papel
 
-Imprima **20 cópias de cada ficha** e guarde em uma gaveta com etiqueta "CRISE". Uma ficha por pessoa atendida. Depois que o sistema voltar, alguém digita tudo na ordem de numeração.
+Imprima **20 cópias de cada ficha** e guarde em uma gaveta com etiqueta "CRISE". Uma ficha por pessoa atendida. Depois que o sistema voltar, alguém digita tudo na ordem de numeraçêo.
 
 ## Ficha A: atendimento
 
-Número da ficha: ______ (numere à mão, em sequência)  Data: ____/____/______  Hora: ____:____
+Número da ficha: ______ (numere à mêo, em sequência)  Data: ____/____/______  Hora: ____:____
 
 Atendente: ______________________
 
@@ -31,13 +31,13 @@ Pendência (o que falta e quem resolve): ____________________________
 
 ## Ficha B: caixa e recibo manual
 
-Recibo nº ______ (talão numerado)  Data: ____/____/______
+Recibo nº ______ (talêo numerado)  Data: ____/____/______
 
 Recebi de: ______________________  Valor: R$ ____________
 
 Referente a: ______________________________________
 
-Forma: ( ) dinheiro  ( ) transferência  ( ) cartão (comprovante anexo)
+Forma: ( ) dinheiro  ( ) transferência  ( ) cartêo (comprovante anexo)
 
 Assinatura de quem recebeu: ______________________
 
@@ -55,7 +55,7 @@ Prioridade: ( ) urgente  ( ) hoje  ( ) pode esperar
 
 Responsável: ______________________  Prazo: ____/____/______
 
-Situação: ( ) aberto  ( ) em andamento  ( ) concluído
+Situaçêo: ( ) aberto  ( ) em andamento  ( ) concluído
 
 ## Ficha D: lista de chamada e acompanhamento do dia
 
@@ -70,8 +70,8 @@ Situação: ( ) aberto  ( ) em andamento  ( ) concluído
 
 ## Quando o sistema voltar
 
-1. Digite as fichas **na ordem de numeração**, com o nome de quem digitou e a hora.
-2. Marque cada ficha digitada. **Não jogue fora.** Arquive por 12 meses, ao menos.
+1. Digite as fichas **na ordem de numeraçêo**, com o nome de quem digitou e a hora.
+2. Marque cada ficha digitada. **Nêo jogue fora.** Arquive por 12 meses, ao menos.
 3. Se a ficha tem dado pessoal, guarde trancada e destrua com segurança depois do prazo combinado.
 
 ## Fecho

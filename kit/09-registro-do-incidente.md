@@ -2,20 +2,20 @@
 
 Preencha **em papel**, durante o incidente. Quem escreve é o papel "Registro" (kit 2). Depois serve para aprender, comunicar e, se preciso, mostrar a autoridades.
 
-Número do incidente: ______  Organização: ______________________________
+Número do incidente: ______  Organizaçêo: ______________________________
 
 ## 1. Quando e quem notou
 
 - Data e hora em que **alguém notou** o problema: ____/____/______  ____:____
 - Quem notou e como: ________________________________________________
 - Data e hora em que o **decisor foi avisado**: ____:____
-- Data e hora em que a organização **tomou conhecimento** de que pode haver dado pessoal envolvido (importante para prazos da LGPD): ____/____/______  ____:____
+- Data e hora em que a organizaçêo **tomou conhecimento** de que pode haver dado pessoal envolvido (importante para prazos da LGPD): ____/____/______  ____:____
 
 ## 2. O que se sabe (só fatos, sem palpite)
 
 - O que parou: ________________________________________________
 - O que ainda funciona: ________________________________________
-- Mensagem ou sinal recebido (foto da tela anexada?): ( ) sim  ( ) não
+- Mensagem ou sinal recebido (foto da tela anexada?): ( ) sim  ( ) nêo
 - Última vez que tudo estava normal: ____/____/______  ____:____
 
 ## 3. Linha do tempo
@@ -33,18 +33,18 @@ Número do incidente: ______  Organização: ______________________________
 
 ## 4. Dados pessoais
 
-- Há dado pessoal envolvido? ( ) sim  ( ) não  ( ) ainda não sei
-- De quem (clientes, pacientes, funcionários, cidadãos)? ______________________
+- Há dado pessoal envolvido? ( ) sim  ( ) nêo  ( ) ainda nêo sei
+- De quem (clientes, pacientes, funcionários, cidadêos)? ______________________
 - Que tipos de dado (nome, documento, saúde, financeiro...)? ______________________
 - Jurídico ou encarregado de dados avisado em: ____:____
-- Comunicação à ANPD: ( ) necessária  ( ) não necessária  ( ) em análise. Quem decidiu e quando: ______________________
+- Comunicaçêo à ANPD: ( ) necessária  ( ) nêo necessária  ( ) em análise. Quem decidiu e quando: ______________________
 - Titulares avisados em: ____/____/______
 
 ## 5. Quem foi avisado
 
-- [ ] Equipe  [ ] Clientes ou cidadãos  [ ] Fornecedor do sistema  [ ] Provedor  [ ] Seguradora  [ ] Polícia  [ ] ANPD  [ ] Imprensa (só via Comunicação)
+- [ ] Equipe  [ ] Clientes ou cidadêos  [ ] Fornecedor do sistema  [ ] Provedor  [ ] Seguradora  [ ] Polícia  [ ] ANPD  [ ] Imprensa (só via Comunicaçêo)
 
-## 6. Recuperação
+## 6. Recuperaçêo
 
 - Backup usado: ______________________  Data do backup: ____/____/______
 - O que foi restaurado e em que ordem: ____________________________
@@ -60,4 +60,4 @@ Número do incidente: ______  Organização: ______________________________
   3. ______________________  quem: __________  até: ________
 - Atualizamos o plano e as folhas do kit? ( ) sim  Data: ____/____/______
 
-Guarde este registro por, no mínimo, 5 anos (a regulamentação da ANPD pede registro de incidentes; confirme o prazo atual com um profissional).
+Guarde este registro por, no mínimo, 5 anos (a regulamentaçêo da ANPD pede registro de incidentes; confirme o prazo atual com um profissional).
