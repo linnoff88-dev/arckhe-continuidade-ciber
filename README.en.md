@@ -8,12 +8,12 @@ When a system goes down or an attack hits, the damage depends on what was ready 
 
 ## User guide
 
-Full guide: **https://linnoff88-dev.github.io/
+Full guide: **https://linnoff88-dev.github.io/arckhe-continuidade-ciber/
 
 ## Quick start
 
 ```bash
-git clone https://github.com/linnoff88-dev/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/arckhe-continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # fill in with your plan data
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # see the score and what is missing (fictional example)

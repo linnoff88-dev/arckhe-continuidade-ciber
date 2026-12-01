@@ -16,8 +16,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 from conteudo_pt import PT  # noqa: E402
 
 SLUG = "continuidade-ciber"
-REPO = "https://github.com/linnoff88-dev/continuidade-ciber"
-BASE = "https://linnoff88-dev.github.io/
+REPO = "https://github.com/linnoff88-dev/arckhe-continuidade-ciber"
+BASE = "https://linnoff88-dev.github.io/arckhe-continuidade-ciber/
 LANGS = {
     "pt": dict(html="pt-BR", prefix="", kit="../kit/", mdkit=REPO + "/blob/main/kit/", rel="../", tgl="Alternar tema"),
     "en": dict(html="en", prefix="en/", kit="../../kit/en/", mdkit=REPO + "/blob/main/kit/en/", rel="../../", tgl="Toggle theme"),
@@ -31,8 +31,8 @@ LABELS = {
 }
 
 CSS = r"""
-  :root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#f0c070;--sky:#38bdf8;--pro:#cbd5e1;--ok:#7CE0C6;color-scheme:dark}
-  body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#a16207;--sky:#0369a1;--pro:#b45309;--ok:#0E6B55;color-scheme:light}
+  :root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#7CE0C6;color-scheme:dark}
+  body.light{--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--amb2:#AA85B1;--sky:#697B93;--pro:#b45309;--ok:#0E6B55;color-scheme:light}
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   *{box-sizing:border-box}

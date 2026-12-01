@@ -1,44 +1,33 @@
-# Kit Continuidade (ARCKHê)
+[![arckhe-continuidade-ciber — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-continuidade-ciber/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Kit Continuidade (ARCKHÉ AI)
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+## O que é
 
-## O que êÂ©
-
-Quando o sistema cai ou um ataque chega, o estrago depende do que estava pronto antes. O Kit Continuidade êÂ© um conjunto gratuito de folhas para imprimir e de um verificador simples, feito para pequenas empresas, prefeituras e profissionais autêÂ´nomos. Ele ajuda a definir o que nêÂ£o pode parar, quem decide, como proteger os dados e o que fazer nas primeiras 24 horas. Para comeêÂ§ar basta papel, caneta e meia hora com a equipe. êâ° material educativo e nêÂ£o substitui consultoria têÂ©cnica ou jurêÂ­dica.
+Quando o sistema cai ou um ataque chega, o estrago depende do que estava pronto antes. O Kit Continuidade é um conjunto gratuito de folhas para imprimir e de um verificador simples, feito para pequenas empresas, prefeituras e profissionais autônomos. Ele ajuda a definir o que não pode parar, quem decide, como proteger os dados e o que fazer nas primeiras 24 horas. Para começar basta papel, caneta e meia hora com a equipe. É material educativo e não substitui consultoria técnica ou jurídica.
 
 ## Guia de uso
 
-Guia completo: **https://linnoff88-dev.github.io/
+Guia completo: **https://linnoff88-dev.github.io/arckhe-continuidade-ciber/guia/**
 
-## Uso rêÂ¡pido
+## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/arckhe-continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # preencha com os dados do seu plano
-python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # veja a nota e o que falta (exemplo fictêÂ­cio)
+python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # veja a nota e o que falta (exemplo fictício)
 ```
 
-## ConteêÂºdo
+## Conteúdo
 
-- `guia/`: a pêÂ¡gina do guia em PT, EN e ES.
+- `guia/`: a página do guia em PT, EN e ES.
 - `kit/`: 10 folhas para imprimir (HTML e Markdown), em `kit/en/` e `kit/es/` nos outros idiomas.
-- `verificador/`: `verifica.py` (Python 3, sêÂ³ leitura, sem rede), `plano-modelo.json` e `plano-exemplo.json`.
-- `tools/`: gerador das pêÂ¡ginas.
+- `verificador/`: `verifica.py` (Python 3, só leitura, sem rede), `plano-modelo.json` e `plano-exemplo.json`.
+- `tools/`: gerador das páginas.
 
 ## Aviso
 
-Material educativo, gratuito e aberto (ARCKHê AI). NêÂ£o garante seguranêÂ§a nem substitui consultoria têÂ©cnica ou jurêÂ­dica. Incidente com dado pessoal tem regras da LGPD e da ANPD: confirme prazos e regras atuais no site da ANPD ou com um profissional.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Material educativo, gratuito e aberto (ARCKHÉ AI). Não garante segurança nem substitui consultoria técnica ou jurídica. Incidente com dado pessoal tem regras da LGPD e da ANPD: confirme prazos e regras atuais no site da ANPD ou com um profissional.

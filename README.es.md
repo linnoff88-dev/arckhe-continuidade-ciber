@@ -8,12 +8,12 @@ Cuando un sistema cae o llega un ataque, el daño depende de lo que estaba listo
 
 ## Guía de uso
 
-Guía completa: **https://linnoff88-dev.github.io/
+Guía completa: **https://linnoff88-dev.github.io/arckhe-continuidade-ciber/
 
 ## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/continuidade-ciber.git
+git clone https://github.com/linnoff88-dev/arckhe-continuidade-ciber.git
 cd continuidade-ciber
 cp verificador/plano-modelo.json meu-plano.json     # complete con los datos de su plan
 python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13   # vea la nota y lo que falta (ejemplo ficticio)

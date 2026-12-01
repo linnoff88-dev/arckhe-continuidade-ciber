@@ -92,7 +92,7 @@
  "guia_sub": "Cinco passos. Os três primeiros sêo de papel; o verificador vem depois.",
  "s1_t": "Baixe o kit",
  "s1_p": "Pelo botêo de ZIP acima ou pelo Git.",
- "s1_c": "git clone https://github.com/linnoff88-dev/continuidade-ciber.git\ncd continuidade-ciber",
+ "s1_c": "git clone https://github.com/linnoff88-dev/arckhe-continuidade-ciber.git\ncd continuidade-ciber",
  "s2_t": "Preencha as folhas 1 a 4 com a equipe",
  "s2_p": "Reserve 30 minutos. Comece pela folha 1 (o que nêo pode parar) e termine pela 4 (plano das 24 horas). Depois faça as folhas 5 a 10 na ordem que fizer sentido, uma por semana.",
  "s2_c": "# as folhas ficam em kit/ (imprima os arquivos .html)\nkit/01-o-que-nao-pode-parar.html",

@@ -92,7 +92,7 @@
  "guia_sub": "Five steps. The first three are paper-based; use the checker afterward.",
  "s1_t": "Download the kit",
  "s1_p": "Use the ZIP button above or Git.",
- "s1_c": "git clone https://github.com/linnoff88-dev/continuidade-ciber.git\ncd continuidade-ciber",
+ "s1_c": "git clone https://github.com/linnoff88-dev/arckhe-continuidade-ciber.git\ncd continuidade-ciber",
  "s2_t": "Fill out sheets 1 to 4 with your team",
  "s2_p": "Set aside 30 minutes. Start with sheet 1 (what must keep running) and finish with sheet 4 (the 24-hour plan). Then complete sheets 5 to 10 in whatever order makes sense, one per week.",
  "s2_c": "# the sheets are in kit/ (print the .html files)\nkit/01-o-que-nao-pode-parar.html",
