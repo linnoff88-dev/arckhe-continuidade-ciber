@@ -1,4 +1,4 @@
-[![arckhe-continuidade-ciber — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-continuidade-ciber/)
+[![arckhe-continuidade-ciber — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-continuidade-ciber/guia/index.html)
 
 # Kit Continuidade (ARCKHÉ AI)
 
