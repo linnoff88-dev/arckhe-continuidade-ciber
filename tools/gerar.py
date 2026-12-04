@@ -16,8 +16,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 from conteudo_pt import PT  # noqa: E402
 
 SLUG = "continuidade-ciber"
-REPO = "https://github.com/linnoff88-dev/arckhe-continuidade-ciber"
-BASE = "https://linnoff88-dev.github.io/arckhe-continuidade-ciber/
+REPO = "https://github.com/inematds/continuidade-ciber"
+BASE = "https://inematds.github.io/continuidade-ciber"
 LANGS = {
     "pt": dict(html="pt-BR", prefix="", kit="../kit/", mdkit=REPO + "/blob/main/kit/", rel="../", tgl="Alternar tema"),
     "en": dict(html="en", prefix="en/", kit="../../kit/en/", mdkit=REPO + "/blob/main/kit/en/", rel="../../", tgl="Toggle theme"),
@@ -25,14 +25,14 @@ LANGS = {
 }
 BRAND = {"pt": "Kit Continuidade", "en": "Continuity Kit", "es": "Kit de Continuidad"}
 LABELS = {
-    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHê AI. Material educativo: nêÂ£o garante seguranêÂ§a nem substitui consultoria têÂ©cnica ou jurêÂ­dica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
-    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHê AI. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
-    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHê AI. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
+    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHÉ AI.CLUB. Material educativo: não garante segurança nem substitui consultoria técnica ou jurídica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
+    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHÉ AI.CLUB. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
+    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHÉ AI.CLUB. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
 }
 
 CSS = r"""
-  :root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#FACC15;--amb2:#AA85B1;--sky:#697B93;--pro:#cbd5e1;--ok:#7CE0C6;color-scheme:dark}
-  body.light{--bg:#0a0a14;--bg2:#14141f;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#AA85B1;--amb2:#AA85B1;--sky:#697B93;--pro:#b45309;--ok:#0E6B55;color-scheme:light}
+  :root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#f0c070;--sky:#38bdf8;--pro:#cbd5e1;--ok:#7CE0C6;color-scheme:dark}
+  body.light{--bg:#f6f7f9;--bg2:#eceef2;--card:#ffffff;--line:#e1e3ea;--txt:#1a1a22;--mut:#5b5b68;--amb:#a16207;--amb2:#a16207;--sky:#0369a1;--pro:#b45309;--ok:#0E6B55;color-scheme:light}
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   *{box-sizing:border-box}
@@ -50,7 +50,7 @@ CSS = r"""
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
@@ -134,7 +134,7 @@ def page(lang, T):
     for i, (f, t) in enumerate(zip(files, T["kit_items"]), 1):
         items += '<li><span class="n">%02d</span><span class="l"><a href="%s%s.html">%s</a></span><a class="md" href="%s%s.md">%s</a></li>\n' % (
             i, L["kit"], f, html.escape(t), L["mdkit"], f, T["kit_md"])
-    flow = '<span class="arr">ê¢â â</span>'.join("<span>%s</span>" % html.escape(x) for x in T["fluxo"])
+    flow = '<span class="arr">→</span>'.join("<span>%s</span>" % html.escape(x) for x in T["fluxo"])
     # saida real do verificador no idioma
     cmd = "python3 verificador/verifica.py verificador/plano-exemplo.json --hoje 2026-11-13" + ("" if lang == "pt" else " --idioma " + lang)
     out = subprocess.run([sys.executable, str(ROOT / "verificador/verifica.py"), str(ROOT / "verificador/plano-exemplo.json"), "--hoje", "2026-11-13", "--idioma", lang],
@@ -161,12 +161,12 @@ def page(lang, T):
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ê°Å¸âºÂ¡ê¯Â¸Â</span> {BRAND[lang]}</a>
+  <a class="brand" href="#top"><span class="emoji">🛡️</span> {BRAND[lang]}</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHê" href="https://ARCKHê AI" target="_blank" rel="noopener">ARCKHê AI</a>
+    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHê.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#caso">{T['nav_caso']}</a>
@@ -175,7 +175,7 @@ def page(lang, T):
     <a class="sec" href="#lgpd">{T['nav_lgpd']}</a>
     <a class="sec" href="#tecnico">{T['nav_tec']}</a>
     <span class="lang">{selector}</span>
-    <button class="tgl" id="themeToggle" aria-label="{L['tgl']}" title="{L['tgl']}">ê°Å¸Åâ¢</button>
+    <button class="tgl" id="themeToggle" aria-label="{L['tgl']}" title="{L['tgl']}">🌙</button>
     <a class="btn" href="{REPO}" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
@@ -309,9 +309,9 @@ def page(lang, T):
 <footer>
   <div class="wrap">
     <div class="pill">HTML</div><div class="pill">Markdown</div><div class="pill">Python 3</div>
-    <p style="margin-top:18px">{BRAND[lang]} êÂ· {T['foot_nota']} êÂ·
-      <a href="{REPO}">{T['foot_repo']}</a> êÂ·
-      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
+    <p style="margin-top:18px">{BRAND[lang]} · {T['foot_nota']} ·
+      <a href="{REPO}">{T['foot_repo']}</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
@@ -319,10 +319,10 @@ def page(lang, T):
   (function(){{
     var KEY='{SLUG}-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){{ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }}
+    if(localStorage.getItem(KEY)==='light'){{ b.classList.add('light'); t.textContent='☀️'; }}
     t.addEventListener('click',function(){{
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     }});
   }})();
