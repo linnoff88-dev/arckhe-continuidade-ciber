@@ -17,7 +17,7 @@ from conteudo_pt import PT  # noqa: E402
 
 SLUG = "continuidade-ciber"
 REPO = "https://github.com/inematds/continuidade-ciber"
-BASE = "https://inematds.github.io/continuidade-ciber"
+BASE = "https://linnoff88-dev.github.io/arckhe-continuidade-ciber"
 LANGS = {
     "pt": dict(html="pt-BR", prefix="", kit="../kit/", mdkit=REPO + "/blob/main/kit/", rel="../", tgl="Alternar tema"),
     "en": dict(html="en", prefix="en/", kit="../../kit/en/", mdkit=REPO + "/blob/main/kit/en/", rel="../../", tgl="Toggle theme"),
@@ -50,7 +50,7 @@ CSS = r"""
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhé{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
@@ -164,7 +164,7 @@ def page(lang, T):
   <a class="brand" href="#top"><span class="emoji">🛡️</span> {BRAND[lang]}</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
+    <a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
     <a class="pro" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">PRO</a>
   </span>
@@ -311,7 +311,7 @@ def page(lang, T):
     <div class="pill">HTML</div><div class="pill">Markdown</div><div class="pill">Python 3</div>
     <p style="margin-top:18px">{BRAND[lang]} · {T['foot_nota']} ·
       <a href="{REPO}">{T['foot_repo']}</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber">ARCKHÉ AI.CLUB</a></p>
+      <a href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber">Arckhé AI.CLUB</a></p>
   </div>
 </footer>
 
