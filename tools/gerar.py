@@ -16,8 +16,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 from conteudo_pt import PT  # noqa: E402
 
 SLUG = "continuidade-ciber"
-REPO = "https://github.com/inematds/continuidade-ciber"
-BASE = "https://linnoff88-dev.github.io/arckhe-continuidade-ciber"
+REPO = "https://github.com/linnoff88-dev/arckhe-continuidade-ciber"
+BASE = "https://linnoff88-dev.github.io/arckhe-continuidade-ciber/arckhe-continuidade-ciber"
 LANGS = {
     "pt": dict(html="pt-BR", prefix="", kit="../kit/", mdkit=REPO + "/blob/main/kit/", rel="../", tgl="Alternar tema"),
     "en": dict(html="en", prefix="en/", kit="../../kit/en/", mdkit=REPO + "/blob/main/kit/en/", rel="../../", tgl="Toggle theme"),
@@ -25,9 +25,9 @@ LANGS = {
 }
 BRAND = {"pt": "Kit Continuidade", "en": "Continuity Kit", "es": "Kit de Continuidad"}
 LABELS = {
-    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHÉ AI.CLUB. Material educativo: não garante segurança nem substitui consultoria técnica ou jurídica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
-    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHÉ AI.CLUB. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
-    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHÉ AI.CLUB. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
+    "pt": dict(print="Imprimir esta folha", back="Voltar ao guia", sheet="Folha", footer="Kit Continuidade, ARCKHÉ AI. Material educativo: não garante segurança nem substitui consultoria técnica ou jurídica.", index="Kit Continuidade: folhas para imprimir", sel="Idioma"),
+    "en": dict(print="Print this sheet", back="Back to the guide", sheet="Sheet", footer="Continuity Kit, ARCKHÉ AI. Educational material: it does not guarantee security or replace technical or legal advice.", index="Continuity Kit: printable sheets", sel="Language"),
+    "es": dict(print="Imprimir esta ficha", back="Volver a la guia", sheet="Ficha", footer="Kit de Continuidad, ARCKHÉ AI. Material educativo: no garantiza seguridad ni reemplaza asesoria tecnica o juridica.", index="Kit de Continuidad: fichas para imprimir", sel="Idioma"),
 }
 
 CSS = r"""
@@ -164,9 +164,7 @@ def page(lang, T):
   <a class="brand" href="#top"><span class="emoji">🛡️</span> {BRAND[lang]}</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
-    <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhé" href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber/arckhe-continuidade-ciber" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <div class="links">
     <a class="sec" href="#caso">{T['nav_caso']}</a>
@@ -311,7 +309,7 @@ def page(lang, T):
     <div class="pill">HTML</div><div class="pill">Markdown</div><div class="pill">Python 3</div>
     <p style="margin-top:18px">{BRAND[lang]} · {T['foot_nota']} ·
       <a href="{REPO}">{T['foot_repo']}</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber">Arckhé AI.CLUB</a></p>
+      <a href="https://linnoff88-dev.github.io/arckhe-continuidade-ciber/arckhe-continuidade-ciber">Arckhé AI</a></p>
   </div>
 </footer>
 
